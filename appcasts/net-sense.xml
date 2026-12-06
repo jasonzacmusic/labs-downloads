@@ -6,6 +6,29 @@
         <description>Studio network monitoring for Mac, by Nathaniel Labs.</description>
         <language>en</language>
         <item>
+            <title>1.10.0</title>
+            <pubDate>Sun, 06 Dec 2026 22:21:41 +0530</pubDate>
+            <sparkle:version>202612062216</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <netsense:sha256>c1ef21212ddf472accb9486ed1726ffa79a49ffa1f636ef38cc9ef10ffc4bf30</netsense:sha256>
+            <description sparkle:format="markdown"><![CDATA[# Net Sense 1.10.0
+
+No more false switching between ACT and Jio, and full control of which provider carries what.
+
+- Fixed: one lost packet was being read as a bad line, moving the whole school to the other line and back several times a day. Each move dropped every call and download.
+- Fixed: Open on ACT and Open on Jio now come back by themselves after a restart
+- New on the Lines screen: download a file by ACT, by Jio, or by both together for the most speed
+- New on the Lines screen: one press puts every phone, tablet, laptop or desktop on one line
+- Ready for a third line: if one line fails, the school moves to the fastest of the others]]></description>
+            <enclosure
+                url="https://github.com/jasonzacmusic/labs-downloads/releases/download/downloads/Net-Sense-1.10.0-mac.dmg"
+                sparkle:version="202612062216"
+                sparkle:shortVersionString="1.10.0"
+                length="19680680"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.9.1</title>
             <pubDate>Mon, 02 Nov 2026 15:51:59 +0530</pubDate>
             <sparkle:version>202611021549</sparkle:version>
