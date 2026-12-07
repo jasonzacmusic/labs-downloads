@@ -6,6 +6,28 @@
         <description>Studio network monitoring for Mac, by Nathaniel Labs.</description>
         <language>en</language>
         <item>
+            <title>1.11.0</title>
+            <pubDate>Mon, 07 Dec 2026 05:58:53 +0530</pubDate>
+            <sparkle:version>202612070555</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <netsense:sha256>090795ef4ce58c1644b84f4dd8b7ac125737fcef7576677efd595c456ec4e297</netsense:sha256>
+            <description sparkle:format="markdown"><![CDATA[# Net Sense 1.11.0
+
+The studio Mac mini stays on ACT and moves to Jio in about ten seconds; device-kind choices now stick for new devices; line downloads can be saved to any computer; and there is an Upload by a line card.
+
+- A failing line is confirmed and left in about ten seconds instead of a minute
+- By kind of device remembers the choice for devices that join later
+- Save to this computer for downloads started from another computer
+- Upload by a line: YouTube Studio, Drive, Dropbox or WeTransfer on ACT or Jio]]></description>
+            <enclosure
+                url="https://github.com/jasonzacmusic/labs-downloads/releases/download/downloads/Net-Sense-1.11.0-mac.dmg"
+                sparkle:version="202612070555"
+                sparkle:shortVersionString="1.11.0"
+                length="20287114"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.10.0</title>
             <pubDate>Sun, 06 Dec 2026 22:21:41 +0530</pubDate>
             <sparkle:version>202612062216</sparkle:version>
