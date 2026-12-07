@@ -4,24 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Shruti</title>
         <item>
-            <title>1.4.41</title>
-            <pubDate>Sun, 08 Nov 2026 10:02:34 +0530</pubDate>
+            <title>1.4.42</title>
+            <pubDate>Mon, 07 Dec 2026 14:39:34 +0530</pubDate>
             <sparkle:minimumAutoupdateVersion>68</sparkle:minimumAutoupdateVersion>
-            <sparkle:version>76</sparkle:version>
-            <sparkle:shortVersionString>1.4.41</sparkle:shortVersionString>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.4.42</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.41
+            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.42
 
-- Shruti is now fully self-contained: the one-click import of settings from another mixer app has been removed from Setup and from the `shruti` command line. Your existing Shruti mix, favourites, effects and exclusions are untouched.
-- Other audio-routing apps' background engines are still never captured, so Shruti cannot feed its own output back into a loop.
-- The website and help text no longer refer to other companies' products.
+- Connect Bluetooth headphones and speakers from Shruti. The Output menu now lists every paired pair of headphones or speaker that is not connected yet, under "Bluetooth: click to connect". One click connects it and makes it the Mac's output as soon as macOS offers its sound.
+- The Output menu can disconnect the Bluetooth device that is playing, and opens Bluetooth Settings for pairing something new.
+- While connecting, the Output row says "Connecting to …"; if the device is off or out of range, it says so in plain words instead of waiting forever.
+- New command: `shruti bluetooth output-only <name> on|off`.
+- Each device's Output Only setting still decides whether its microphone is used, so headphones set to Output Only keep full music quality after connecting.
 
 Requires macOS 14.2 or later; Apple silicon and Intel. Existing settings, app arrangements and window preferences are retained.
 ]]></description>
-            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.41.dmg" length="11805904" type="application/octet-stream" sparkle:edSignature="35HB7ngfOAhJARJLOSHtxhVt9gO/W9+TK2WzMBDLDwlFAteBMkzbalJg8G8S1x6UzCtvNMWHasIuEw2SSWDRDA=="></enclosure>
+            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.42.dmg" length="11830146" type="application/octet-stream" sparkle:edSignature="zDRjIBue4VPXRnYKjHpEiOAitR8Qyy48K6DYBoCIYsY7WfieuWrqrmNg2CuKvMUDU2LJiSvdsERJEFWnpA/SDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vyJwYTpXHxGskPO9FAg+sDkwq6IfdpqWjYcuqlFCy5ksw3HBTHjALeYZYdeapVxyg5KSMsThoM8HqYfRnu+lCQ==
-length: 1769
+edSignature: xJTMAJT1zSGyqsYTqiwriYvMNyw1DfqkAtWCx3jO5UtaZeeZ7LGxoONVphBgYsP/9zcds1vK195mnN3hgiySCg==
+length: 2108
 -->
