@@ -6,6 +6,25 @@
         <description>Studio network monitoring for Mac, by Nathaniel Labs.</description>
         <language>en</language>
         <item>
+            <title>1.13.1</title>
+            <pubDate>Tue, 08 Dec 2026 16:54:16 +0530</pubDate>
+            <sparkle:version>202612081651</sparkle:version>
+            <sparkle:shortVersionString>1.13.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <netsense:sha256>7955f5eaa7ae524c7e3222ef0cf3f6300e66ff3dd38c63ce453458eabc780345</netsense:sha256>
+            <description sparkle:format="markdown"><![CDATA[# Net Sense 1.13.1
+
+Net Sense can now move a completely full router over to one group per line.
+
+- A device's old router group becomes its line's shared group, so no free slot is needed.]]></description>
+            <enclosure
+                url="https://github.com/jasonzacmusic/labs-downloads/releases/download/downloads/Net-Sense-1.13.1-mac.dmg"
+                sparkle:version="202612081651"
+                sparkle:shortVersionString="1.13.1"
+                length="19702318"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.13.0</title>
             <pubDate>Tue, 08 Dec 2026 16:43:39 +0530</pubDate>
             <sparkle:version>202612081640</sparkle:version>
