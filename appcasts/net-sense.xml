@@ -6,6 +6,27 @@
         <description>Studio network monitoring for Mac, by Nathaniel Labs.</description>
         <language>en</language>
         <item>
+            <title>1.12.0</title>
+            <pubDate>Tue, 08 Dec 2026 16:31:14 +0530</pubDate>
+            <sparkle:version>202612081628</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <netsense:sha256>b299fcc4ad70d81671899027b309ee3e38f293251a20720dfb97590c16767009</netsense:sha256>
+            <description sparkle:format="markdown"><![CDATA[# Net Sense 1.12.0
+
+Headsets like the Meta Quest get their own line, and computers on a network cable follow the desktops' line.
+
+- New Headsets row under By kind of device: a device named Quest, Oculus, Vision Pro or headset joins it.
+- Computers on a cable (Mac minis, the Pi) count as desktops; routers and printers do not.
+- Every system in System by system shows the icon of its kind.]]></description>
+            <enclosure
+                url="https://github.com/jasonzacmusic/labs-downloads/releases/download/downloads/Net-Sense-1.12.0-mac.dmg"
+                sparkle:version="202612081628"
+                sparkle:shortVersionString="1.12.0"
+                length="19696059"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.11.0</title>
             <pubDate>Mon, 07 Dec 2026 05:58:53 +0530</pubDate>
             <sparkle:version>202612070555</sparkle:version>
