@@ -6,6 +6,27 @@
         <description>Studio network monitoring for Mac, by Nathaniel Labs.</description>
         <language>en</language>
         <item>
+            <title>1.13.0</title>
+            <pubDate>Tue, 08 Dec 2026 16:43:39 +0530</pubDate>
+            <sparkle:version>202612081640</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <netsense:sha256>d0c9569e3465c7ee39fe55234755d58f067cb99f87b12e5347f6f82edee3ed2d</netsense:sha256>
+            <description sparkle:format="markdown"><![CDATA[# Net Sense 1.13.0
+
+Net Sense now uses one router group per internet line, so any number of devices can be put on ACT or Jio.
+
+- Fixes 'The number of IpGroups has reached the limit' when pinning devices.
+- Devices pinned by older versions move into their line's group the next time their line is set.
+- The studio Mac mini keeps its own rule, unchanged.]]></description>
+            <enclosure
+                url="https://github.com/jasonzacmusic/labs-downloads/releases/download/downloads/Net-Sense-1.13.0-mac.dmg"
+                sparkle:version="202612081640"
+                sparkle:shortVersionString="1.13.0"
+                length="19702712"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.12.0</title>
             <pubDate>Tue, 08 Dec 2026 16:31:14 +0530</pubDate>
             <sparkle:version>202612081628</sparkle:version>
