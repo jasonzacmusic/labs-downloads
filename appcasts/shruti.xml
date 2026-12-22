@@ -4,26 +4,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Shruti</title>
         <item>
-            <title>1.4.42</title>
-            <pubDate>Mon, 07 Dec 2026 14:39:34 +0530</pubDate>
+            <title>1.4.45</title>
+            <pubDate>Tue, 22 Dec 2026 22:38:37 +0530</pubDate>
             <sparkle:minimumAutoupdateVersion>68</sparkle:minimumAutoupdateVersion>
-            <sparkle:version>78</sparkle:version>
-            <sparkle:shortVersionString>1.4.42</sparkle:shortVersionString>
+            <sparkle:version>81</sparkle:version>
+            <sparkle:shortVersionString>1.4.45</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.42
+            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.45
 
-- Connect Bluetooth headphones and speakers from Shruti. The Output menu now lists every paired pair of headphones or speaker that is not connected yet, under "Bluetooth: click to connect". One click connects it and makes it the Mac's output as soon as macOS offers its sound.
-- The Output menu can disconnect the Bluetooth device that is playing, and opens Bluetooth Settings for pairing something new.
-- While connecting, the Output row says "Connecting to …"; if the device is off or out of range, it says so in plain words instead of waiting forever.
-- New command: `shruti bluetooth output-only <name> on|off`.
-- Each device's Output Only setting still decides whether its microphone is used, so headphones set to Output Only keep full music quality after connecting.
+**Every sound has a name**
+- A sound an AI assistant plays from its own command line now shows up under that assistant. Its fader, Mute, and Mute AI apps all reach it. Before this, Shruti could not see it at all.
+- A sound from a script or background job that no app owns gets its own row, named after the program that played it.
+- A muted app stays muted when it starts a new helper to play a sound. Before this, up to two seconds of a new chime could be heard.
+- A second running copy of an app is controlled along with the first.
+- Rows named only "Helper" are gone when the sound already shows under its app, and a saved control on a helper no longer attaches and lets go over and over.
 
-Requires macOS 14.2 or later; Apple silicon and Intel. Existing settings, app arrangements and window preferences are retained.
+**Smart features do what they say**
+- Loudness Guard holds the very first instant of a spike. Until now the first 1.5 ms could pass above the ceiling.
+- Loudness Guard checks where each app plays. One app sent to headphones is guarded even when the Mac is on speakers.
+- Auto-Duck reacts as soon as an app that is already open starts using the mic.
+- A DAW or instrument with its input open no longer keeps everything else lowered. Untick Instruments and DAWs in Smart to count them again.
+
+**Steadier**
+- If the output changes while Shruti is starting, it now catches up. Before, it could apply the wrong device's saved volume for the rest of the day.
+
+**Also in this release, from 1.4.43 and 1.4.44**
+- Live Apps groups AI assistants, DAWs and instruments, with background audio in its own section.
+- Mute AI apps silences the assistants in one click and each keeps its own setting.
+- Option-click the menu-bar icon for Mute All. It also covers bypassed instruments, and releasing it brings back your mix.
+
+Requires macOS 14.2 or later. Apple silicon and Intel.
 ]]></description>
-            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.42.dmg" length="11830146" type="application/octet-stream" sparkle:edSignature="zDRjIBue4VPXRnYKjHpEiOAitR8Qyy48K6DYBoCIYsY7WfieuWrqrmNg2CuKvMUDU2LJiSvdsERJEFWnpA/SDA=="></enclosure>
+            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.45.dmg" length="12084950" type="application/octet-stream" sparkle:edSignature="1RQaOQvU9iIG7qc3dXZhBMAIrqTshb9PNcPCziacsgsN/04u9eTwuw3ydintz42qCS2BmOqrFldFA3AisB9CAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xJTMAJT1zSGyqsYTqiwriYvMNyw1DfqkAtWCx3jO5UtaZeeZ7LGxoONVphBgYsP/9zcds1vK195mnN3hgiySCg==
-length: 2108
+edSignature: V+vLi6wMYxjKWwXaGK9fhGkyun8u+LbthymTs6SW+sdYCSopVcOQeugKEBSD46u+CZSU/GzxlC+KqyEzg1hWDQ==
+length: 2960
 -->
