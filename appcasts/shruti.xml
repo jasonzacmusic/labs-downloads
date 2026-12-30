@@ -4,41 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Shruti</title>
         <item>
-            <title>1.4.45</title>
-            <pubDate>Tue, 22 Dec 2026 22:38:37 +0530</pubDate>
+            <title>1.4.46</title>
+            <pubDate>Wed, 30 Dec 2026 14:57:17 +0530</pubDate>
             <sparkle:minimumAutoupdateVersion>68</sparkle:minimumAutoupdateVersion>
-            <sparkle:version>81</sparkle:version>
-            <sparkle:shortVersionString>1.4.45</sparkle:shortVersionString>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>1.4.46</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.45
+            <description sparkle:format="markdown"><![CDATA[# Shruti 1.4.46
 
-**Every sound has a name**
-- A sound an AI assistant plays from its own command line now shows up under that assistant. Its fader, Mute, and Mute AI apps all reach it. Before this, Shruti could not see it at all.
-- A sound from a script or background job that no app owns gets its own row, named after the program that played it.
-- A muted app stays muted when it starts a new helper to play a sound. Before this, up to two seconds of a new chime could be heard.
-- A second running copy of an app is controlled along with the first.
-- Rows named only "Helper" are gone when the sound already shows under its app, and a saved control on a helper no longer attaches and lets go over and over.
+**Your DAW and instruments stay yours**
+- An app opened by another app keeps its own sound. If an AI assistant opened REAPER, Logic or Pianoteq for you, Shruti used to play it through the assistant's fader: much quieter, and slightly late. Now it always follows its own row, and an app on bypass stays completely untouched.
+- DAWs and instruments now start on bypass, with no added delay, and stay there until you choose otherwise. A level you had already set by hand is kept.
+- Solo no longer silences a DAW or instrument on bypass. Mute All still covers everything.
+- Chorale, Manch, Sangat, Reed 44, Koral MIDI, Omnisphere, Keyscape, Organteq and the Arturia, Spitfire, UVI and Audio Modeling instruments join REAPER, Logic, MainStage and Pianoteq on the list that Follow-Me, Auto-Duck and Loudness Guard leave alone.
 
-**Smart features do what they say**
-- Loudness Guard holds the very first instant of a spike. Until now the first 1.5 ms could pass above the ceiling.
-- Loudness Guard checks where each app plays. One app sent to headphones is guarded even when the Mac is on speakers.
-- Auto-Duck reacts as soon as an app that is already open starts using the mic.
-- A DAW or instrument with its input open no longer keeps everything else lowered. Untick Instruments and DAWs in Smart to count them again.
+**Calmer during a session**
+- When a muted app keeps running small background checks that never make a sound, Shruti no longer sets up a silent audio device for each one. If one of them does play, it is still muted at once.
 
-**Steadier**
-- If the output changes while Shruti is starting, it now catches up. Before, it could apply the wrong device's saved volume for the rest of the day.
-
-**Also in this release, from 1.4.43 and 1.4.44**
-- Live Apps groups AI assistants, DAWs and instruments, with background audio in its own section.
-- Mute AI apps silences the assistants in one click and each keeps its own setting.
-- Option-click the menu-bar icon for Mute All. It also covers bypassed instruments, and releasing it brings back your mix.
+What an assistant plays from its own command line still belongs to that assistant, and Mute AI apps still covers it.
 
 Requires macOS 14.2 or later. Apple silicon and Intel.
 ]]></description>
-            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.45.dmg" length="12084950" type="application/octet-stream" sparkle:edSignature="1RQaOQvU9iIG7qc3dXZhBMAIrqTshb9PNcPCziacsgsN/04u9eTwuw3ydintz42qCS2BmOqrFldFA3AisB9CAA=="></enclosure>
+            <enclosure url="https://shruti.nathanielschool.com/downloads/Shruti-1.4.46.dmg" length="12118951" type="application/octet-stream" sparkle:edSignature="bvG90OVsOiLI9RAYFpubqFvi3cB+RD38/OFxNcsqNvsSWbgnkmeIVwQt2VfR0quS05pSDq2490m5yYnk0FXODw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: V+vLi6wMYxjKWwXaGK9fhGkyun8u+LbthymTs6SW+sdYCSopVcOQeugKEBSD46u+CZSU/GzxlC+KqyEzg1hWDQ==
-length: 2960
+edSignature: h6hEf7zUujcHdvtsHco50YNDb5AdEUTvFvDhoaat9BPg6tfe3B1xf6Y1sX86QA6J5Q0ou8Miiulu3qH450exBA==
+length: 2424
 -->
